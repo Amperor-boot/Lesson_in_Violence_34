@@ -125,7 +125,6 @@
   <ItemGroup>
     <ClCompile Include="source.cpp" />
     <ClCompile Include="task_1.cpp" />
-    <ClCompile Include="task_2.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="header.h" />

@@ -1,7 +1,7 @@
 #include "header.h"
 
 //Getting access to the identifiers in the std namespace without needing to prefix them with std::
-using namespace std;
+//using namespace std;
 
 class Figure
 {
